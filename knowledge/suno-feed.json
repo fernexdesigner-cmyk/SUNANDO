@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-02T02:16:55.265Z",
+  "checked": "2026-12-03T07:09:37.719Z",
   "sources": [
     {
       "id": "release-notes",
@@ -27,6 +27,42 @@
     }
   ],
   "items": [
+    {
+      "url": "https://suno.com/release-notes/remix-holiday-classics",
+      "title": "Remix the holiday classics",
+      "source": "release-notes",
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "url": "https://suno.com/release-notes/remix-holiday-classics\\",
+      "title": "Remix holiday classics\\",
+      "source": "release-notes",
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "url": "https://suno.com/blog/remix-the-holiday-classics-on-suno",
+      "title": "Remix the Holiday Classics on Suno",
+      "source": "blog",
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "url": "https://suno.com/blog/remix-the-holiday-classics-on-suno\\",
+      "title": "Remix the holiday classics on suno\\",
+      "source": "blog",
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "url": "https://help.suno.com/en/articles/14974337",
+      "title": "",
+      "source": "help",
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "url": "https://help.suno.com/en/articles/14974401",
+      "title": "",
+      "source": "help",
+      "firstSeen": "2026-12-03"
+    },
     {
       "url": "https://suno.com/blog/tiktok-music-library",
       "title": "Resources How to find and use the TikTok music library",
@@ -59,7 +95,7 @@
     },
     {
       "url": "https://suno.com/blog/introducing-visuals",
-      "title": "Introducing Visuals",
+      "title": "Product updates Introducing Visuals",
       "source": "blog",
       "firstSeen": "2026-11-17"
     },
