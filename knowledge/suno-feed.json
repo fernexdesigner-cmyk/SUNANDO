@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-07T08:01:27.509Z",
+  "checked": "2026-12-08T01:56:14.300Z",
   "sources": [
     {
       "id": "release-notes",
@@ -28,6 +28,30 @@
   ],
   "items": [
     {
+      "url": "https://suno.com/release-notes/edit-lyrics",
+      "title": "A new way to edit lyrics",
+      "source": "release-notes",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "url": "https://suno.com/release-notes/edit-lyrics\\",
+      "title": "Edit lyrics\\",
+      "source": "release-notes",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "url": "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem",
+      "title": "Promoting Human Artistry and a Healthy Music Ecosystem",
+      "source": "blog",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "url": "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem\\",
+      "title": "Promoting human artistry and a healthy music ecosystem\\",
+      "source": "blog",
+      "firstSeen": "2026-12-08"
+    },
+    {
       "url": "https://suno.com/release-notes/remix-holiday-classics",
       "title": "Remix the holiday classics",
       "source": "release-notes",
@@ -41,7 +65,7 @@
     },
     {
       "url": "https://suno.com/blog/remix-the-holiday-classics-on-suno",
-      "title": "Remix the Holiday Classics on Suno",
+      "title": "Product updates Remix the Holiday Classics on Suno",
       "source": "blog",
       "firstSeen": "2026-12-03"
     },
