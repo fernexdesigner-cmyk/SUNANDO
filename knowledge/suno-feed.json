@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-14T07:49:39.545Z",
+  "checked": "2026-12-15T10:02:18.358Z",
   "sources": [
     {
       "id": "release-notes",
@@ -28,6 +28,18 @@
   ],
   "items": [
     {
+      "url": "https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration",
+      "title": "v6.1 and v6.1-wild: crisper vocals and more control",
+      "source": "blog",
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "url": "https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration\\",
+      "title": "V6 1 and v6 1 wild crisper vocals more control and bigger exploration\\",
+      "source": "blog",
+      "firstSeen": "2026-12-15"
+    },
+    {
       "url": "https://suno.com/release-notes/edit-lyrics",
       "title": "A new way to edit lyrics",
       "source": "release-notes",
@@ -41,7 +53,7 @@
     },
     {
       "url": "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem",
-      "title": "Promoting Human Artistry and a Healthy Music Ecosystem",
+      "title": "Announcements Promoting Human Artistry and a Healthy Music Ecosystem",
       "source": "blog",
       "firstSeen": "2026-12-08"
     },
@@ -1804,6 +1816,8 @@
       "firstSeen": "2026-10-24"
     }
   ],
-  "latestModelSeen": "v6",
-  "detected": []
+  "latestModelSeen": "v6.1",
+  "detected": [
+    "v6.1"
+  ]
 }
