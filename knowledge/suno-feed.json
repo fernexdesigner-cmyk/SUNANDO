@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-17T12:57:21.368Z",
+  "checked": "2026-12-17T22:00:36.574Z",
   "sources": [
     {
       "id": "release-notes",
@@ -27,6 +27,30 @@
     }
   ],
   "items": [
+    {
+      "url": "https://suno.com/release-notes/spin",
+      "title": "Introducing Spin",
+      "source": "release-notes",
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "url": "https://suno.com/release-notes/spin\\",
+      "title": "Spin\\",
+      "source": "release-notes",
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "url": "https://suno.com/blog/start-a-spin-a-new-way-to-create-on-suno",
+      "title": "Product updates Start a Spin: a new way to create on Suno",
+      "source": "blog",
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "url": "https://suno.com/blog/start-a-spin-a-new-way-to-create-on-suno\\",
+      "title": "Start a spin a new way to create on suno\\",
+      "source": "blog",
+      "firstSeen": "2026-12-17"
+    },
     {
       "url": "https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration",
       "title": "Product updates v6.1 and v6.1-wild: crisper vocals and more control",
@@ -1800,18 +1824,6 @@
     {
       "url": "https://blog.suno.com/_next/static/chunks/app/blog/page-4161e1bf4b7179f9.js?dpl=dpl_95moNvpZJLTjCqhaq4Y8CMYEU1yQ",
       "title": "Page 4161e1bf4b7179f9.js?dpl=dpl_95moNvpZJLTjCqhaq4Y8CMYEU1yQ",
-      "source": "blog",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/blog/opengraph-image?fcf7eecd8a8e07c8",
-      "title": "Opengraph image?fcf7eecd8a8e07c8",
-      "source": "blog",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/blog/opengraph-image?fcf7eecd8a8e07c8\\",
-      "title": "Opengraph image?fcf7eecd8a8e07c8\\",
       "source": "blog",
       "firstSeen": "2026-10-24"
     }
