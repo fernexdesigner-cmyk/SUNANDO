@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-18T12:38:45.462Z",
+  "checked": "2026-12-18T21:55:50.663Z",
   "sources": [
     {
       "id": "release-notes",
@@ -27,6 +27,18 @@
     }
   ],
   "items": [
+    {
+      "url": "https://suno.com/blog/a-look-back-at-the-spark-program",
+      "title": "Spotlights A look back at the Spark program",
+      "source": "blog",
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "url": "https://suno.com/blog/a-look-back-at-the-spark-program\\",
+      "title": "A look back at the spark program\\",
+      "source": "blog",
+      "firstSeen": "2026-12-18"
+    },
     {
       "url": "https://suno.com/release-notes/spin",
       "title": "Introducing Spin",
@@ -1812,18 +1824,6 @@
     {
       "url": "https://suno.com/blog/v3",
       "title": "Product updates Introducing v3",
-      "source": "blog",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/blog/v-day",
-      "title": "Product updates Introducing the Suno Valentine's Day Experience",
-      "source": "blog",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://blog.suno.com/_next/static/chunks/app/blog/page-4161e1bf4b7179f9.js?dpl=dpl_95moNvpZJLTjCqhaq4Y8CMYEU1yQ",
-      "title": "Page 4161e1bf4b7179f9.js?dpl=dpl_95moNvpZJLTjCqhaq4Y8CMYEU1yQ",
       "source": "blog",
       "firstSeen": "2026-10-24"
     }
