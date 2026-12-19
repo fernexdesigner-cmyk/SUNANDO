@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-19T16:59:28.957Z",
+  "checked": "2026-12-19T21:13:49.362Z",
   "sources": [
     {
       "id": "release-notes",
@@ -42,6 +42,24 @@
     {
       "url": "https://suno.com/blog/fundraising-announcement-may-2024",
       "title": "Announcements Suno has raised $125 million",
+      "source": "blog",
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "url": "https://suno.com/release-notes/v6-1-based-on-your-feedback",
+      "title": "v6.1 and v6.1-wild, based on your feedback",
+      "source": "release-notes",
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "url": "https://suno.com/release-notes/v6-1-based-on-your-feedback\\",
+      "title": "V6 1 based on your feedback\\",
+      "source": "release-notes",
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "url": "https://suno.com/blog/sos-vol-1",
+      "title": "Announcements The Summer of Suno, Vol. 1",
       "source": "blog",
       "firstSeen": "2026-12-19"
     },
@@ -1806,24 +1824,6 @@
     {
       "url": "https://suno.com/blog/future-of-music",
       "title": "Essays The Future of Music",
-      "source": "blog",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/blog/sos-vol-2",
-      "title": "Announcements The Summer of Suno, Vol. 2",
-      "source": "blog",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/blog/suno-for-mobile",
-      "title": "Product updates Introducing Suno for Mobile",
-      "source": "blog",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/blog/audio-inputs",
-      "title": "Product updates Audio Inputs",
       "source": "blog",
       "firstSeen": "2026-10-24"
     }
