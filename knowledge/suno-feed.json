@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-19T05:05:04.139Z",
+  "checked": "2026-12-19T11:58:22.968Z",
   "sources": [
     {
       "id": "release-notes",
@@ -30,6 +30,12 @@
     {
       "url": "https://suno.com/blog/v-day",
       "title": "Product updates Introducing the Suno Valentine's Day Experience",
+      "source": "blog",
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "url": "https://suno.com/blog/v3",
+      "title": "Product updates Introducing v3",
       "source": "blog",
       "firstSeen": "2026-12-19"
     },
@@ -1818,12 +1824,6 @@
     {
       "url": "https://suno.com/blog/sos-vol-1",
       "title": "Announcements The Summer of Suno, Vol. 1",
-      "source": "blog",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/blog/fundraising-announcement-may-2024",
-      "title": "Announcements Suno has raised $125 million",
       "source": "blog",
       "firstSeen": "2026-10-24"
     }
