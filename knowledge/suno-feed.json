@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-20T17:17:31.712Z",
+  "checked": "2026-12-20T21:33:01.469Z",
   "sources": [
     {
       "id": "release-notes",
@@ -78,6 +78,24 @@
     {
       "url": "https://suno.com/blog/covers",
       "title": "Product updates Introducing Covers",
+      "source": "blog",
+      "firstSeen": "2026-12-20"
+    },
+    {
+      "url": "https://suno.com/blog/welcome-jack",
+      "title": "Announcements Welcome Jack",
+      "source": "blog",
+      "firstSeen": "2026-12-20"
+    },
+    {
+      "url": "https://suno.com/blog/personas",
+      "title": "Product updates Introducing Personas",
+      "source": "blog",
+      "firstSeen": "2026-12-20"
+    },
+    {
+      "url": "https://suno.com/blog/suno-partners-with-audible-magic",
+      "title": "Partnerships Suno Partners with Audible Magic",
       "source": "blog",
       "firstSeen": "2026-12-20"
     },
@@ -1806,24 +1824,6 @@
     {
       "url": "https://suno.com/blog/songeditor",
       "title": "Product updates A New Level of Creative Control",
-      "source": "blog",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/blog/introducing-v4-5",
-      "title": "Product updates Introducing v4.5",
-      "source": "blog",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/blog/android",
-      "title": "Product updates Android, meet Suno",
-      "source": "blog",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/blog/v4",
-      "title": "Product updates Introducing v4",
       "source": "blog",
       "firstSeen": "2026-10-24"
     }
