@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-20T04:54:40.581Z",
+  "checked": "2026-12-20T12:07:39.503Z",
   "sources": [
     {
       "id": "release-notes",
@@ -42,6 +42,24 @@
     {
       "url": "https://suno.com/blog/audio-inputs",
       "title": "Product updates Audio Inputs",
+      "source": "blog",
+      "firstSeen": "2026-12-20"
+    },
+    {
+      "url": "https://suno.com/blog/floss",
+      "title": "Announcements Suno Remix Contest (feat. Flosstradamus)",
+      "source": "blog",
+      "firstSeen": "2026-12-20"
+    },
+    {
+      "url": "https://suno.com/blog/community",
+      "title": "Announcements Summer of Suno, Vol. 2 Winners",
+      "source": "blog",
+      "firstSeen": "2026-12-20"
+    },
+    {
+      "url": "https://suno.com/blog/future-of-music",
+      "title": "Essays The Future of Music",
       "source": "blog",
       "firstSeen": "2026-12-20"
     },
@@ -1806,24 +1824,6 @@
     {
       "url": "https://suno.com/blog/suno-partners-with-audible-magic",
       "title": "Partnerships Suno Partners with Audible Magic",
-      "source": "blog",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/blog/introducing-suno-scenes",
-      "title": "Product updates Introducing Suno Scenes",
-      "source": "blog",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/blog/suno-students",
-      "title": "Announcements Introducing Sunoversity",
-      "source": "blog",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/blog/covers",
-      "title": "Product updates Introducing Covers",
       "source": "blog",
       "firstSeen": "2026-10-24"
     }
