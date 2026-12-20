@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-20T12:07:39.503Z",
+  "checked": "2026-12-20T17:17:31.712Z",
   "sources": [
     {
       "id": "release-notes",
@@ -60,6 +60,24 @@
     {
       "url": "https://suno.com/blog/future-of-music",
       "title": "Essays The Future of Music",
+      "source": "blog",
+      "firstSeen": "2026-12-20"
+    },
+    {
+      "url": "https://suno.com/blog/introducing-suno-scenes",
+      "title": "Product updates Introducing Suno Scenes",
+      "source": "blog",
+      "firstSeen": "2026-12-20"
+    },
+    {
+      "url": "https://suno.com/blog/suno-students",
+      "title": "Announcements Introducing Sunoversity",
+      "source": "blog",
+      "firstSeen": "2026-12-20"
+    },
+    {
+      "url": "https://suno.com/blog/covers",
+      "title": "Product updates Introducing Covers",
       "source": "blog",
       "firstSeen": "2026-12-20"
     },
@@ -1806,24 +1824,6 @@
     {
       "url": "https://suno.com/blog/v4",
       "title": "Product updates Introducing v4",
-      "source": "blog",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/blog/welcome-jack",
-      "title": "Announcements Welcome Jack",
-      "source": "blog",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/blog/personas",
-      "title": "Product updates Introducing Personas",
-      "source": "blog",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/blog/suno-partners-with-audible-magic",
-      "title": "Partnerships Suno Partners with Audible Magic",
       "source": "blog",
       "firstSeen": "2026-10-24"
     }
