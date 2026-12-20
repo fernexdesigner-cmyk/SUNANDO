@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-19T21:13:49.362Z",
+  "checked": "2026-12-20T04:54:40.581Z",
   "sources": [
     {
       "id": "release-notes",
@@ -27,6 +27,24 @@
     }
   ],
   "items": [
+    {
+      "url": "https://suno.com/blog/sos-vol-2",
+      "title": "Announcements The Summer of Suno, Vol. 2",
+      "source": "blog",
+      "firstSeen": "2026-12-20"
+    },
+    {
+      "url": "https://suno.com/blog/suno-for-mobile",
+      "title": "Product updates Introducing Suno for Mobile",
+      "source": "blog",
+      "firstSeen": "2026-12-20"
+    },
+    {
+      "url": "https://suno.com/blog/audio-inputs",
+      "title": "Product updates Audio Inputs",
+      "source": "blog",
+      "firstSeen": "2026-12-20"
+    },
     {
       "url": "https://suno.com/blog/v-day",
       "title": "Product updates Introducing the Suno Valentine's Day Experience",
@@ -1806,24 +1824,6 @@
     {
       "url": "https://suno.com/blog/covers",
       "title": "Product updates Introducing Covers",
-      "source": "blog",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/blog/floss",
-      "title": "Announcements Suno Remix Contest (feat. Flosstradamus)",
-      "source": "blog",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/blog/community",
-      "title": "Announcements Summer of Suno, Vol. 2 Winners",
-      "source": "blog",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/blog/future-of-music",
-      "title": "Essays The Future of Music",
       "source": "blog",
       "firstSeen": "2026-10-24"
     }
