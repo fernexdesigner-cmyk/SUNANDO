@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-21T05:32:02.105Z",
+  "checked": "2026-12-21T15:07:20.133Z",
   "sources": [
     {
       "id": "release-notes",
@@ -42,6 +42,36 @@
     {
       "url": "https://suno.com/blog/v4",
       "title": "Product updates Introducing v4",
+      "source": "blog",
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "url": "https://suno.com/blog/studio-2-1",
+      "title": "Product updates Studio 2.1: Vocal Tune, Actions and Video Tracks",
+      "source": "blog",
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "url": "https://suno.com/blog/welcome-paul",
+      "title": "Announcements Welcome Paul",
+      "source": "blog",
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "url": "https://suno.com/blog/suno-acquires-wavtool",
+      "title": "Announcements Suno Acquires WavTool",
+      "source": "blog",
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "url": "https://suno.com/blog/songeditor",
+      "title": "Product updates A New Level of Creative Control",
+      "source": "blog",
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "url": "https://suno.com/blog/studio-2-1\\",
+      "title": "Studio 2 1\\",
       "source": "blog",
       "firstSeen": "2026-12-21"
     },
@@ -1794,36 +1824,6 @@
     {
       "url": "https://suno.com/blog/v5-5",
       "title": "Product updates Suno v5.5: More Expressive. More You.",
-      "source": "blog",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/blog/studio1_2",
-      "title": "Product updates What's New in Suno Studio 1.2",
-      "source": "blog",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/blog/wmg-partnership",
-      "title": "Partnerships A new chapter in music creation",
-      "source": "blog",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/blog/series-c-announcement",
-      "title": "Announcements The Future of Music is Already Here",
-      "source": "blog",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/blog/suno-studio",
-      "title": "Product updates Introducing Suno Studio",
-      "source": "blog",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/blog/songs-of-love-suno",
-      "title": "Partnerships Songs of Love Foundation",
       "source": "blog",
       "firstSeen": "2026-10-24"
     }
