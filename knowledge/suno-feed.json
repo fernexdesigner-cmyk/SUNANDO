@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-20T21:33:01.469Z",
+  "checked": "2026-12-21T05:32:02.105Z",
   "sources": [
     {
       "id": "release-notes",
@@ -27,6 +27,24 @@
     }
   ],
   "items": [
+    {
+      "url": "https://suno.com/blog/introducing-v4-5",
+      "title": "Product updates Introducing v4.5",
+      "source": "blog",
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "url": "https://suno.com/blog/android",
+      "title": "Product updates Android, meet Suno",
+      "source": "blog",
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "url": "https://suno.com/blog/v4",
+      "title": "Product updates Introducing v4",
+      "source": "blog",
+      "firstSeen": "2026-12-21"
+    },
     {
       "url": "https://suno.com/blog/sos-vol-2",
       "title": "Announcements The Summer of Suno, Vol. 2",
@@ -1806,24 +1824,6 @@
     {
       "url": "https://suno.com/blog/songs-of-love-suno",
       "title": "Partnerships Songs of Love Foundation",
-      "source": "blog",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/blog/welcome-paul",
-      "title": "Announcements Welcome Paul",
-      "source": "blog",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/blog/suno-acquires-wavtool",
-      "title": "Announcements Suno Acquires WavTool",
-      "source": "blog",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/blog/songeditor",
-      "title": "Product updates A New Level of Creative Control",
       "source": "blog",
       "firstSeen": "2026-10-24"
     }
