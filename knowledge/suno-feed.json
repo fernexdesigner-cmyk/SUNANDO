@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-21T15:07:20.133Z",
+  "checked": "2026-12-22T00:29:49.277Z",
   "sources": [
     {
       "id": "release-notes",
@@ -27,6 +27,48 @@
     }
   ],
   "items": [
+    {
+      "url": "https://suno.com/release-notes/studio-2-1",
+      "title": "Studio 2.1",
+      "source": "release-notes",
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "url": "https://suno.com/release-notes/studio-2-1\\",
+      "title": "Studio 2 1\\",
+      "source": "release-notes",
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "url": "https://suno.com/blog/studio1_2",
+      "title": "Product updates What's New in Suno Studio 1.2",
+      "source": "blog",
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "url": "https://suno.com/blog/wmg-partnership",
+      "title": "Partnerships A new chapter in music creation",
+      "source": "blog",
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "url": "https://suno.com/blog/series-c-announcement",
+      "title": "Announcements The Future of Music is Already Here",
+      "source": "blog",
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "url": "https://suno.com/blog/suno-studio",
+      "title": "Product updates Introducing Suno Studio",
+      "source": "blog",
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "url": "https://suno.com/blog/songs-of-love-suno",
+      "title": "Partnerships Songs of Love Foundation",
+      "source": "blog",
+      "firstSeen": "2026-12-22"
+    },
     {
       "url": "https://suno.com/blog/introducing-v4-5",
       "title": "Product updates Introducing v4.5",
@@ -1782,48 +1824,6 @@
     {
       "url": "https://suno.com/blog/dream-relic",
       "title": "Spotlights How Dream Relic sees sound and gets it stuck in your head",
-      "source": "blog",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/blog/matt-steffanina",
-      "title": "Spotlights Matt Steffanina on owning the music behind the movement",
-      "source": "blog",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/blog/eric-christian",
-      "title": "Spotlights Eric Christian on hearing the orchestra inside a melody",
-      "source": "blog",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/blog/introducing-spark",
-      "title": "Announcements Introducing Spark: Supporting the Next Generation of Independent Artists",
-      "source": "blog",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/blog/stem-separation-updates",
-      "title": "Product updates We’ve made improvements to Stem Separation",
-      "source": "blog",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/blog/6-tips-for-voices",
-      "title": "Resources Your Voice, Reimagined",
-      "source": "blog",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/blog/series-d-announcement",
-      "title": "Announcements The Next Chapter for Suno",
-      "source": "blog",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/blog/v5-5",
-      "title": "Product updates Suno v5.5: More Expressive. More You.",
       "source": "blog",
       "firstSeen": "2026-10-24"
     }
