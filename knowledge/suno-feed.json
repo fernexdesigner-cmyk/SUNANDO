@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-22T23:01:19.692Z",
+  "checked": "2026-12-23T05:56:25.132Z",
   "sources": [
     {
       "id": "release-notes",
@@ -27,6 +27,60 @@
     }
   ],
   "items": [
+    {
+      "url": "https://suno.com/blog/introducing-speech-beta",
+      "title": "Product updates Introducing Speech (beta)",
+      "source": "blog",
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "url": "https://suno.com/blog/introducing-v6",
+      "title": "Product updates Introducing v6",
+      "source": "blog",
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "url": "https://suno.com/blog/about-sidechaining",
+      "title": "Resources Sidechaining Makes Your Music Pump",
+      "source": "blog",
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "url": "https://suno.com/blog/albums-to-discover",
+      "title": "Spotlights 5 Albums You Can't Miss",
+      "source": "blog",
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "url": "https://suno.com/blog/about-eq",
+      "title": "Resources Three Must-learn Tips for Using EQ",
+      "source": "blog",
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "url": "https://suno.com/blog/about-compression",
+      "title": "Resources What Does a Compressor Actually Do?",
+      "source": "blog",
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "url": "https://suno.com/blog/believe-partnership",
+      "title": "Partnerships A New Partnership with Believe and TuneCore",
+      "source": "blog",
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "url": "https://suno.com/blog/tips-for-complete-profile",
+      "title": "Resources Your music deserves a face",
+      "source": "blog",
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "url": "https://suno.com/blog/studio-2",
+      "title": "Product updates Introducing Studio 2.0",
+      "source": "blog",
+      "firstSeen": "2026-12-23"
+    },
     {
       "url": "https://suno.com/release-notes/studio-2-1",
       "title": "Studio 2.1",
@@ -1771,60 +1825,6 @@
       "url": "https://suno.com/release-notes/explore-beta",
       "title": "Explore (Beta)",
       "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/home-page",
-      "title": "Home Page",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/playlists",
-      "title": "Playlists",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/v3-alpha-access-for-pro-premier-members",
-      "title": "V3 Alpha Access for Pro & Premier Members",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/quality-of-life-improvements",
-      "title": "Quality-of-Life Improvements",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/happy-holidays",
-      "title": "Happy Holidays",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://blog.suno.com/_next/static/chunks/app/release-notes/page-4847329ba1250fb4.js?dpl=dpl_95moNvpZJLTjCqhaq4Y8CMYEU1yQ",
-      "title": "Page 4847329ba1250fb4.js?dpl=dpl_95moNvpZJLTjCqhaq4Y8CMYEU1yQ",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/opengraph-image?1caf10ec9845fc51",
-      "title": "Opengraph image?1caf10ec9845fc51",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/opengraph-image?1caf10ec9845fc51\\",
-      "title": "Opengraph image?1caf10ec9845fc51\\",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/blog/behind-the-scenes-make-what-moves-you",
-      "title": "Spotlights Behind the Scenes: Make what moves you",
-      "source": "blog",
       "firstSeen": "2026-10-24"
     }
   ],
