@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-23T13:41:52.170Z",
+  "checked": "2026-12-23T22:53:13.835Z",
   "sources": [
     {
       "id": "release-notes",
@@ -115,6 +115,42 @@
       "url": "https://suno.com/blog/behind-the-scenes-make-what-moves-you",
       "title": "Spotlights Behind the Scenes: Make what moves you",
       "source": "blog",
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "url": "https://suno.com/release-notes/customize-images-pro-and-premier",
+      "title": "🖼️ Customize Images (Pro and Premier)",
+      "source": "release-notes",
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "url": "https://suno.com/release-notes/public-song-search",
+      "title": "🔎 Public Song Search",
+      "source": "release-notes",
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "url": "https://suno.com/release-notes/better-mobile-creation-and-navigation",
+      "title": "Better Mobile Creation and Navigation",
+      "source": "release-notes",
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "url": "https://suno.com/release-notes/follow-the-creators-you-love",
+      "title": "Follow the Creators You Love",
+      "source": "release-notes",
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "url": "https://suno.com/release-notes/profiles",
+      "title": "Profiles",
+      "source": "release-notes",
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "url": "https://suno.com/release-notes/explore-beta",
+      "title": "Explore (Beta)",
+      "source": "release-notes",
       "firstSeen": "2026-12-23"
     },
     {
@@ -1788,42 +1824,6 @@
     {
       "url": "https://suno.com/release-notes/following-feed",
       "title": "Following Feed",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/audio-inputs",
-      "title": "Audio Inputs",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/song-radio",
-      "title": "Song Radio",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/suno-playlists-are-searchable",
-      "title": "Suno playlists are searchable",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/v3-5-is-available-to-everyone",
-      "title": "v3.5 is Available to Everyone",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/explore-styles-and-search-through-your-library",
-      "title": "🔎 Explore Styles and Search Through your Library",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/v3-5-early-access-4-minute-songs",
-      "title": "v3.5 Early Access (4-minute songs)",
       "source": "release-notes",
       "firstSeen": "2026-10-24"
     }
