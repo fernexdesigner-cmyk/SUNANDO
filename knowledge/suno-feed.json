@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-23T22:53:13.835Z",
+  "checked": "2026-12-24T05:58:46.938Z",
   "sources": [
     {
       "id": "release-notes",
@@ -27,6 +27,42 @@
     }
   ],
   "items": [
+    {
+      "url": "https://suno.com/release-notes/audio-inputs",
+      "title": "Audio Inputs",
+      "source": "release-notes",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "url": "https://suno.com/release-notes/song-radio",
+      "title": "Song Radio",
+      "source": "release-notes",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "url": "https://suno.com/release-notes/suno-playlists-are-searchable",
+      "title": "Suno playlists are searchable",
+      "source": "release-notes",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "url": "https://suno.com/release-notes/v3-5-is-available-to-everyone",
+      "title": "v3.5 is Available to Everyone",
+      "source": "release-notes",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "url": "https://suno.com/release-notes/explore-styles-and-search-through-your-library",
+      "title": "🔎 Explore Styles and Search Through your Library",
+      "source": "release-notes",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "url": "https://suno.com/release-notes/v3-5-early-access-4-minute-songs",
+      "title": "v3.5 Early Access (4-minute songs)",
+      "source": "release-notes",
+      "firstSeen": "2026-12-24"
+    },
     {
       "url": "https://suno.com/blog/introducing-speech-beta",
       "title": "Product updates Introducing Speech (beta)",
@@ -1788,42 +1824,6 @@
     {
       "url": "https://suno.com/release-notes/instrumental-and-vocal-stems",
       "title": "Instrumental and Vocal Stems",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/edit-lyrics-are-available-from-within-the-song-page",
-      "title": "Edit Lyrics are available from within the Song Page",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/user-search-and-jump-to-library-pages",
-      "title": "User Search and Jump-to- Library Pages",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/suno-has-a-new-look",
-      "title": "Suno has a new look",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/suno-is-on-ios",
-      "title": "Suno is on iOS 📱🚀",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/audio-inputs-for-everyone",
-      "title": "Audio Inputs for Everyone",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/following-feed",
-      "title": "Following Feed",
       "source": "release-notes",
       "firstSeen": "2026-10-24"
     }
