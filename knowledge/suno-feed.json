@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-24T05:58:46.938Z",
+  "checked": "2026-12-24T13:47:14.592Z",
   "sources": [
     {
       "id": "release-notes",
@@ -60,6 +60,42 @@
     {
       "url": "https://suno.com/release-notes/v3-5-early-access-4-minute-songs",
       "title": "v3.5 Early Access (4-minute songs)",
+      "source": "release-notes",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "url": "https://suno.com/release-notes/edit-lyrics-are-available-from-within-the-song-page",
+      "title": "Edit Lyrics are available from within the Song Page",
+      "source": "release-notes",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "url": "https://suno.com/release-notes/user-search-and-jump-to-library-pages",
+      "title": "User Search and Jump-to- Library Pages",
+      "source": "release-notes",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "url": "https://suno.com/release-notes/suno-has-a-new-look",
+      "title": "Suno has a new look",
+      "source": "release-notes",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "url": "https://suno.com/release-notes/suno-is-on-ios",
+      "title": "Suno is on iOS 📱🚀",
+      "source": "release-notes",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "url": "https://suno.com/release-notes/audio-inputs-for-everyone",
+      "title": "Audio Inputs for Everyone",
+      "source": "release-notes",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "url": "https://suno.com/release-notes/following-feed",
+      "title": "Following Feed",
       "source": "release-notes",
       "firstSeen": "2026-12-24"
     },
@@ -1788,42 +1824,6 @@
     {
       "url": "https://suno.com/release-notes/crop-songs",
       "title": "Crop Songs",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/exclude-styles",
-      "title": "Exclude Styles",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/covers-reimagine-the-music-you-love",
-      "title": "Covers - Reimagine the music you love",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/your-new-homepage",
-      "title": "Your New Homepage",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/pro-premier-creators-now-get-50-credits-per-day",
-      "title": "Pro / Premier creators now get 50 credits per day",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/new-song-ideas-available-on-create",
-      "title": "New song ideas available on Create",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/instrumental-and-vocal-stems",
-      "title": "Instrumental and Vocal Stems",
       "source": "release-notes",
       "firstSeen": "2026-10-24"
     }
