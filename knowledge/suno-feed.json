@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-25T05:55:38.778Z",
+  "checked": "2026-12-25T13:40:24.210Z",
   "sources": [
     {
       "id": "release-notes",
@@ -60,6 +60,42 @@
     {
       "url": "https://suno.com/release-notes/crop-songs",
       "title": "Crop Songs",
+      "source": "release-notes",
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "url": "https://suno.com/release-notes/v4-5-levels-up-creativity",
+      "title": "v4.5 levels up creativity. 🔥",
+      "source": "release-notes",
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "url": "https://suno.com/release-notes/looping-video-song-art-is-here",
+      "title": "Looping video song art is here 🎬",
+      "source": "release-notes",
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "url": "https://suno.com/release-notes/comments-are-here",
+      "title": "Comments are here!",
+      "source": "release-notes",
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "url": "https://suno.com/release-notes/extend-is-live-on-ios",
+      "title": "🚨 Extend is live on iOS!",
+      "source": "release-notes",
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "url": "https://suno.com/release-notes/new-feature-just-dropped-workspaces",
+      "title": "🚨 New feature just dropped: Workspaces",
+      "source": "release-notes",
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "url": "https://suno.com/release-notes/suno-is-now-available-on-android",
+      "title": "Suno is now available on Android 💚",
       "source": "release-notes",
       "firstSeen": "2026-12-25"
     },
@@ -1788,42 +1824,6 @@
     {
       "url": "https://suno.com/release-notes/v4-5-all-a-new-free-model-for-everyone",
       "title": "v4.5-all: A new free model for everyone",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/introducing-suno-studio",
-      "title": "Introducing Suno Studio",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/introducing-v5-the-world-s-best-music-model",
-      "title": "Introducing v5 - the world's best music model",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/introducing-hooks",
-      "title": "Introducing Hooks!",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/listen-and-rank-earn-free-credits",
-      "title": "Listen and Rank, Earn Free Credits! 🎵",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/a-whole-new-level-of-creative-control",
-      "title": "🚨A whole new level of creative control.",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/remix-any-track-across-suno",
-      "title": "Remix any track across Suno 🎶",
       "source": "release-notes",
       "firstSeen": "2026-10-24"
     }
