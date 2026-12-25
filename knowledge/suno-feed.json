@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-24T22:49:56.556Z",
+  "checked": "2026-12-25T05:55:38.778Z",
   "sources": [
     {
       "id": "release-notes",
@@ -27,6 +27,42 @@
     }
   ],
   "items": [
+    {
+      "url": "https://suno.com/release-notes/v4-is-here",
+      "title": "🚨 v4 is here! 🚨",
+      "source": "release-notes",
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "url": "https://suno.com/release-notes/suno-on-android-is-finally-open-to-pre-registration",
+      "title": "Suno on Android is finally open to pre-registration! 🎉",
+      "source": "release-notes",
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "url": "https://suno.com/release-notes/introducing-personas",
+      "title": "Introducing Personas 🎤",
+      "source": "release-notes",
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "url": "https://suno.com/release-notes/introducing-suno-scenes",
+      "title": "Introducing Suno Scenes! 📸",
+      "source": "release-notes",
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "url": "https://suno.com/release-notes/replace-section",
+      "title": "Replace Section",
+      "source": "release-notes",
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "url": "https://suno.com/release-notes/crop-songs",
+      "title": "Crop Songs",
+      "source": "release-notes",
+      "firstSeen": "2026-12-25"
+    },
     {
       "url": "https://suno.com/release-notes/audio-inputs",
       "title": "Audio Inputs",
@@ -1788,42 +1824,6 @@
     {
       "url": "https://suno.com/release-notes/remix-any-track-across-suno",
       "title": "Remix any track across Suno 🎶",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/v4-5-levels-up-creativity",
-      "title": "v4.5 levels up creativity. 🔥",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/looping-video-song-art-is-here",
-      "title": "Looping video song art is here 🎬",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/comments-are-here",
-      "title": "Comments are here!",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/extend-is-live-on-ios",
-      "title": "🚨 Extend is live on iOS!",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/new-feature-just-dropped-workspaces",
-      "title": "🚨 New feature just dropped: Workspaces",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/suno-is-now-available-on-android",
-      "title": "Suno is now available on Android 💚",
       "source": "release-notes",
       "firstSeen": "2026-10-24"
     }
