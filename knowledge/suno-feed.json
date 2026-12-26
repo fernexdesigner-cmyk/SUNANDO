@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-26T05:48:08.158Z",
+  "checked": "2026-12-26T12:56:46.854Z",
   "sources": [
     {
       "id": "release-notes",
@@ -60,6 +60,42 @@
     {
       "url": "https://suno.com/release-notes/v4-5-all-a-new-free-model-for-everyone",
       "title": "v4.5-all: A new free model for everyone",
+      "source": "release-notes",
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "url": "https://suno.com/release-notes/imessage-keyboard-integration",
+      "title": "iMessage Keyboard Integration",
+      "source": "release-notes",
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "url": "https://suno.com/release-notes/lyrics-improvements-on-web",
+      "title": "Lyrics improvements on Web",
+      "source": "release-notes",
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "url": "https://suno.com/release-notes/make-a-custom-soccer-anthem",
+      "title": "Make a custom soccer anthem",
+      "source": "release-notes",
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "url": "https://suno.com/release-notes/advanced-stems",
+      "title": "Stem Separation improvements",
+      "source": "release-notes",
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "url": "https://suno.com/release-notes/share-from-ios-notes-and-voice-memos",
+      "title": "Share from iOS Notes and Voice Memos",
+      "source": "release-notes",
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "url": "https://suno.com/release-notes/mobile-app-improvements",
+      "title": "Mobile App Improvements",
       "source": "release-notes",
       "firstSeen": "2026-12-26"
     },
@@ -1788,42 +1824,6 @@
     {
       "url": "https://suno.com/release-notes/studio-updates-sept26",
       "title": "Updates to Suno Studio",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/offline-playlists-on-mobile",
-      "title": "Offline Playlists on Mobile",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/playlist-improvements-on-web-and-ios",
-      "title": "Playlist Improvements on Web and Mobile",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/studio-2",
-      "title": "Studio 2.0 is here",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/updates-to-voices",
-      "title": "Updates to Voices",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/cover-art-improvements",
-      "title": "Cover Art Improvements",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/duration-slider-on-web",
-      "title": "Duration Slider on Web",
       "source": "release-notes",
       "firstSeen": "2026-10-24"
     }
