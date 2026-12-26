@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-26T12:56:46.854Z",
+  "checked": "2026-12-26T21:45:58.789Z",
   "sources": [
     {
       "id": "release-notes",
@@ -96,6 +96,42 @@
     {
       "url": "https://suno.com/release-notes/mobile-app-improvements",
       "title": "Mobile App Improvements",
+      "source": "release-notes",
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "url": "https://suno.com/release-notes/offline-playlists-on-mobile",
+      "title": "Offline Playlists on Mobile",
+      "source": "release-notes",
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "url": "https://suno.com/release-notes/playlist-improvements-on-web-and-ios",
+      "title": "Playlist Improvements on Web and Mobile",
+      "source": "release-notes",
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "url": "https://suno.com/release-notes/studio-2",
+      "title": "Studio 2.0 is here",
+      "source": "release-notes",
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "url": "https://suno.com/release-notes/updates-to-voices",
+      "title": "Updates to Voices",
+      "source": "release-notes",
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "url": "https://suno.com/release-notes/cover-art-improvements",
+      "title": "Cover Art Improvements",
+      "source": "release-notes",
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "url": "https://suno.com/release-notes/duration-slider-on-web",
+      "title": "Duration Slider on Web",
       "source": "release-notes",
       "firstSeen": "2026-12-26"
     },
@@ -1788,42 +1824,6 @@
     {
       "url": "https://suno.com/release-notes/collaboration-on-suno",
       "title": "Collaboration on Suno",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/studio-updates-oct26",
-      "title": "Improvements to Studio: Tighter timing, clip stretching and fade curves.",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/albums",
-      "title": "Albums",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/introducing-speech-beta",
-      "title": "Introducing Speech (beta)",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/studio-improved-midi",
-      "title": "Suno Studio: Improved MIDI and more",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/introducing-v6",
-      "title": "Introducing v6",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/studio-updates-sept26",
-      "title": "Updates to Suno Studio",
       "source": "release-notes",
       "firstSeen": "2026-10-24"
     }
