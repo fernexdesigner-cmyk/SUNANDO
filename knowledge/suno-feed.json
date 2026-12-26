@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-25T22:49:57.003Z",
+  "checked": "2026-12-26T05:48:08.158Z",
   "sources": [
     {
       "id": "release-notes",
@@ -27,6 +27,42 @@
     }
   ],
   "items": [
+    {
+      "url": "https://suno.com/release-notes/android-auto-and-carplay-integration",
+      "title": "Android Auto and CarPlay Integration",
+      "source": "release-notes",
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "url": "https://suno.com/release-notes/introducing-v5-5-voices-custom-models-and-my-taste",
+      "title": "Introducing v5.5: Voices, Custom Models, and My Taste",
+      "source": "release-notes",
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "url": "https://suno.com/release-notes/studio-just-leveled-up",
+      "title": "Studio just leveled up",
+      "source": "release-notes",
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "url": "https://suno.com/release-notes/make-loops-and-samples-from-scratch-with-sounds",
+      "title": "Make loops and samples from scratch with Sounds",
+      "source": "release-notes",
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "url": "https://suno.com/release-notes/meet-our-new-create-features-sample-mashup",
+      "title": "Meet our new Create features: Sample + Mashup",
+      "source": "release-notes",
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "url": "https://suno.com/release-notes/v4-5-all-a-new-free-model-for-everyone",
+      "title": "v4.5-all: A new free model for everyone",
+      "source": "release-notes",
+      "firstSeen": "2026-12-26"
+    },
     {
       "url": "https://suno.com/release-notes/v4-is-here",
       "title": "🚨 v4 is here! 🚨",
@@ -1788,42 +1824,6 @@
     {
       "url": "https://suno.com/release-notes/duration-slider-on-web",
       "title": "Duration Slider on Web",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/imessage-keyboard-integration",
-      "title": "iMessage Keyboard Integration",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/lyrics-improvements-on-web",
-      "title": "Lyrics improvements on Web",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/make-a-custom-soccer-anthem",
-      "title": "Make a custom soccer anthem",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/advanced-stems",
-      "title": "Stem Separation improvements",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/share-from-ios-notes-and-voice-memos",
-      "title": "Share from iOS Notes and Voice Memos",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/mobile-app-improvements",
-      "title": "Mobile App Improvements",
       "source": "release-notes",
       "firstSeen": "2026-10-24"
     }
