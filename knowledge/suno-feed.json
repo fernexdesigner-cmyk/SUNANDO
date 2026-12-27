@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-26T21:45:58.789Z",
+  "checked": "2026-12-27T05:39:07.202Z",
   "sources": [
     {
       "id": "release-notes",
@@ -27,6 +27,42 @@
     }
   ],
   "items": [
+    {
+      "url": "https://suno.com/release-notes/studio-updates-oct26",
+      "title": "Improvements to Studio: Tighter timing, clip stretching and fade curves.",
+      "source": "release-notes",
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "url": "https://suno.com/release-notes/albums",
+      "title": "Albums",
+      "source": "release-notes",
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "url": "https://suno.com/release-notes/introducing-speech-beta",
+      "title": "Introducing Speech (beta)",
+      "source": "release-notes",
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "url": "https://suno.com/release-notes/studio-improved-midi",
+      "title": "Suno Studio: Improved MIDI and more",
+      "source": "release-notes",
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "url": "https://suno.com/release-notes/introducing-v6",
+      "title": "Introducing v6",
+      "source": "release-notes",
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "url": "https://suno.com/release-notes/studio-updates-sept26",
+      "title": "Updates to Suno Studio",
+      "source": "release-notes",
+      "firstSeen": "2026-12-27"
+    },
     {
       "url": "https://suno.com/release-notes/android-auto-and-carplay-integration",
       "title": "Android Auto and CarPlay Integration",
@@ -1790,42 +1826,6 @@
       "title": "V3\\",
       "source": "blog",
       "firstSeen": "2026-10-29"
-    },
-    {
-      "url": "https://suno.com/blog/v-day\\",
-      "title": "V day\\",
-      "source": "blog",
-      "firstSeen": "2026-10-29"
-    },
-    {
-      "url": "https://suno.com/release-notes/more-studio-updates-oct26",
-      "title": "Suno Studio Updates, Shaped by your Feedback",
-      "source": "release-notes",
-      "firstSeen": "2026-10-29"
-    },
-    {
-      "url": "https://suno.com/release-notes/more-studio-updates-oct26\\",
-      "title": "More studio updates oct26\\",
-      "source": "release-notes",
-      "firstSeen": "2026-10-29"
-    },
-    {
-      "url": "https://suno.com/release-notes/suno-mcp-beta",
-      "title": "Suno MCP (beta)",
-      "source": "release-notes",
-      "firstSeen": "2026-10-28"
-    },
-    {
-      "url": "https://suno.com/release-notes/suno-on-ios-update",
-      "title": "Updates for Suno on iOS",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
-    },
-    {
-      "url": "https://suno.com/release-notes/collaboration-on-suno",
-      "title": "Collaboration on Suno",
-      "source": "release-notes",
-      "firstSeen": "2026-10-24"
     }
   ],
   "latestModelSeen": "v6.1",
