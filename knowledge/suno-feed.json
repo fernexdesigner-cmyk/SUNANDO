@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-30T06:14:28.866Z",
+  "checked": "2026-12-30T14:19:25.745Z",
   "sources": [
     {
       "id": "release-notes",
@@ -72,6 +72,54 @@
     {
       "url": "https://suno.com/blog/introducing-spark\\",
       "title": "Introducing spark\\",
+      "source": "blog",
+      "firstSeen": "2026-12-30"
+    },
+    {
+      "url": "https://suno.com/blog/introducing-speech-beta\\",
+      "title": "Introducing speech beta\\",
+      "source": "blog",
+      "firstSeen": "2026-12-30"
+    },
+    {
+      "url": "https://suno.com/blog/about-eq\\",
+      "title": "About eq\\",
+      "source": "blog",
+      "firstSeen": "2026-12-30"
+    },
+    {
+      "url": "https://suno.com/blog/about-compression\\",
+      "title": "About compression\\",
+      "source": "blog",
+      "firstSeen": "2026-12-30"
+    },
+    {
+      "url": "https://suno.com/blog/believe-partnership\\",
+      "title": "Believe partnership\\",
+      "source": "blog",
+      "firstSeen": "2026-12-30"
+    },
+    {
+      "url": "https://suno.com/blog/tips-for-complete-profile\\",
+      "title": "Tips for complete profile\\",
+      "source": "blog",
+      "firstSeen": "2026-12-30"
+    },
+    {
+      "url": "https://suno.com/blog/studio-2\\",
+      "title": "Studio 2\\",
+      "source": "blog",
+      "firstSeen": "2026-12-30"
+    },
+    {
+      "url": "https://suno.com/blog/suno-partnership-bmg\\",
+      "title": "Suno partnership bmg\\",
+      "source": "blog",
+      "firstSeen": "2026-12-30"
+    },
+    {
+      "url": "https://suno.com/blog/suno-updates-tos\\",
+      "title": "Suno updates tos\\",
       "source": "blog",
       "firstSeen": "2026-12-30"
     },
@@ -1777,54 +1825,6 @@
       "url": "https://suno.com/release-notes/v3-alpha-access-for-pro-premier-members\\",
       "title": "V3 alpha access for pro premier members\\",
       "source": "release-notes",
-      "firstSeen": "2026-10-29"
-    },
-    {
-      "url": "https://suno.com/release-notes/quality-of-life-improvements\\",
-      "title": "Quality of life improvements\\",
-      "source": "release-notes",
-      "firstSeen": "2026-10-29"
-    },
-    {
-      "url": "https://suno.com/release-notes/happy-holidays\\",
-      "title": "Happy holidays\\",
-      "source": "release-notes",
-      "firstSeen": "2026-10-29"
-    },
-    {
-      "url": "https://suno.com/blog/rss.xml",
-      "title": "Rss.xml",
-      "source": "blog",
-      "firstSeen": "2026-10-29"
-    },
-    {
-      "url": "https://suno.com/blog/rss.xml\\",
-      "title": "Rss.xml\\",
-      "source": "blog",
-      "firstSeen": "2026-10-29"
-    },
-    {
-      "url": "https://suno.com/blog/behind-the-scenes-make-what-moves-you\\",
-      "title": "Behind the scenes make what moves you\\",
-      "source": "blog",
-      "firstSeen": "2026-10-29"
-    },
-    {
-      "url": "https://suno.com/blog/introducing-v6\\",
-      "title": "Introducing v6\\",
-      "source": "blog",
-      "firstSeen": "2026-10-29"
-    },
-    {
-      "url": "https://suno.com/blog/about-sidechaining\\",
-      "title": "About sidechaining\\",
-      "source": "blog",
-      "firstSeen": "2026-10-29"
-    },
-    {
-      "url": "https://suno.com/blog/albums-to-discover\\",
-      "title": "Albums to discover\\",
-      "source": "blog",
       "firstSeen": "2026-10-29"
     }
   ],
