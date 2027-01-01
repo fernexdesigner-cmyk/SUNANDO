@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-31T23:32:10.533Z",
+  "checked": "2027-01-01T06:47:14.658Z",
   "sources": [
     {
       "id": "release-notes",
@@ -27,6 +27,54 @@
     }
   ],
   "items": [
+    {
+      "url": "https://suno.com/release-notes/suno-on-android-is-finally-open-to-pre-registration\\",
+      "title": "Suno on android is finally open to pre registration\\",
+      "source": "release-notes",
+      "firstSeen": "2027-01-01"
+    },
+    {
+      "url": "https://suno.com/release-notes/introducing-personas\\",
+      "title": "Introducing personas\\",
+      "source": "release-notes",
+      "firstSeen": "2027-01-01"
+    },
+    {
+      "url": "https://suno.com/release-notes/introducing-suno-scenes\\",
+      "title": "Introducing suno scenes\\",
+      "source": "release-notes",
+      "firstSeen": "2027-01-01"
+    },
+    {
+      "url": "https://suno.com/release-notes/replace-section\\",
+      "title": "Replace section\\",
+      "source": "release-notes",
+      "firstSeen": "2027-01-01"
+    },
+    {
+      "url": "https://suno.com/release-notes/crop-songs\\",
+      "title": "Crop songs\\",
+      "source": "release-notes",
+      "firstSeen": "2027-01-01"
+    },
+    {
+      "url": "https://suno.com/release-notes/exclude-styles\\",
+      "title": "Exclude styles\\",
+      "source": "release-notes",
+      "firstSeen": "2027-01-01"
+    },
+    {
+      "url": "https://suno.com/release-notes/covers-reimagine-the-music-you-love\\",
+      "title": "Covers reimagine the music you love\\",
+      "source": "release-notes",
+      "firstSeen": "2027-01-01"
+    },
+    {
+      "url": "https://suno.com/release-notes/your-new-homepage\\",
+      "title": "Your new homepage\\",
+      "source": "release-notes",
+      "firstSeen": "2027-01-01"
+    },
     {
       "url": "https://suno.com/release-notes/public-song-search\\",
       "title": "Public song search\\",
@@ -1776,54 +1824,6 @@
     {
       "url": "https://suno.com/release-notes/a-whole-new-level-of-creative-control\\",
       "title": "A whole new level of creative control\\",
-      "source": "release-notes",
-      "firstSeen": "2026-10-29"
-    },
-    {
-      "url": "https://suno.com/release-notes/remix-any-track-across-suno\\",
-      "title": "Remix any track across suno\\",
-      "source": "release-notes",
-      "firstSeen": "2026-10-29"
-    },
-    {
-      "url": "https://suno.com/release-notes/v4-5-levels-up-creativity\\",
-      "title": "V4 5 levels up creativity\\",
-      "source": "release-notes",
-      "firstSeen": "2026-10-29"
-    },
-    {
-      "url": "https://suno.com/release-notes/looping-video-song-art-is-here\\",
-      "title": "Looping video song art is here\\",
-      "source": "release-notes",
-      "firstSeen": "2026-10-29"
-    },
-    {
-      "url": "https://suno.com/release-notes/comments-are-here\\",
-      "title": "Comments are here\\",
-      "source": "release-notes",
-      "firstSeen": "2026-10-29"
-    },
-    {
-      "url": "https://suno.com/release-notes/extend-is-live-on-ios\\",
-      "title": "Extend is live on ios\\",
-      "source": "release-notes",
-      "firstSeen": "2026-10-29"
-    },
-    {
-      "url": "https://suno.com/release-notes/new-feature-just-dropped-workspaces\\",
-      "title": "New feature just dropped workspaces\\",
-      "source": "release-notes",
-      "firstSeen": "2026-10-29"
-    },
-    {
-      "url": "https://suno.com/release-notes/suno-is-now-available-on-android\\",
-      "title": "Suno is now available on android\\",
-      "source": "release-notes",
-      "firstSeen": "2026-10-29"
-    },
-    {
-      "url": "https://suno.com/release-notes/v4-is-here\\",
-      "title": "V4 is here\\",
       "source": "release-notes",
       "firstSeen": "2026-10-29"
     }
