@@ -1,5 +1,5 @@
 {
-  "checked": "2027-01-01T19:48:07.479Z",
+  "checked": "2027-01-02T06:02:52.421Z",
   "sources": [
     {
       "id": "release-notes",
@@ -27,6 +27,54 @@
     }
   ],
   "items": [
+    {
+      "url": "https://suno.com/release-notes/make-loops-and-samples-from-scratch-with-sounds\\",
+      "title": "Make loops and samples from scratch with sounds\\",
+      "source": "release-notes",
+      "firstSeen": "2027-01-02"
+    },
+    {
+      "url": "https://suno.com/release-notes/meet-our-new-create-features-sample-mashup\\",
+      "title": "Meet our new create features sample mashup\\",
+      "source": "release-notes",
+      "firstSeen": "2027-01-02"
+    },
+    {
+      "url": "https://suno.com/release-notes/v4-5-all-a-new-free-model-for-everyone\\",
+      "title": "V4 5 all a new free model for everyone\\",
+      "source": "release-notes",
+      "firstSeen": "2027-01-02"
+    },
+    {
+      "url": "https://suno.com/release-notes/introducing-suno-studio\\",
+      "title": "Introducing suno studio\\",
+      "source": "release-notes",
+      "firstSeen": "2027-01-02"
+    },
+    {
+      "url": "https://suno.com/release-notes/introducing-v5-the-world-s-best-music-model\\",
+      "title": "Introducing v5 the world s best music model\\",
+      "source": "release-notes",
+      "firstSeen": "2027-01-02"
+    },
+    {
+      "url": "https://suno.com/release-notes/introducing-hooks\\",
+      "title": "Introducing hooks\\",
+      "source": "release-notes",
+      "firstSeen": "2027-01-02"
+    },
+    {
+      "url": "https://suno.com/release-notes/listen-and-rank-earn-free-credits\\",
+      "title": "Listen and rank earn free credits\\",
+      "source": "release-notes",
+      "firstSeen": "2027-01-02"
+    },
+    {
+      "url": "https://suno.com/release-notes/a-whole-new-level-of-creative-control\\",
+      "title": "A whole new level of creative control\\",
+      "source": "release-notes",
+      "firstSeen": "2027-01-02"
+    },
     {
       "url": "https://suno.com/release-notes/suno-on-android-is-finally-open-to-pre-registration\\",
       "title": "Suno on android is finally open to pre registration\\",
@@ -1776,54 +1824,6 @@
     {
       "url": "https://suno.com/release-notes/imessage-keyboard-integration\\",
       "title": "Imessage keyboard integration\\",
-      "source": "release-notes",
-      "firstSeen": "2026-10-29"
-    },
-    {
-      "url": "https://suno.com/release-notes/lyrics-improvements-on-web\\",
-      "title": "Lyrics improvements on web\\",
-      "source": "release-notes",
-      "firstSeen": "2026-10-29"
-    },
-    {
-      "url": "https://suno.com/release-notes/make-a-custom-soccer-anthem\\",
-      "title": "Make a custom soccer anthem\\",
-      "source": "release-notes",
-      "firstSeen": "2026-10-29"
-    },
-    {
-      "url": "https://suno.com/release-notes/advanced-stems\\",
-      "title": "Advanced stems\\",
-      "source": "release-notes",
-      "firstSeen": "2026-10-29"
-    },
-    {
-      "url": "https://suno.com/release-notes/share-from-ios-notes-and-voice-memos\\",
-      "title": "Share from ios notes and voice memos\\",
-      "source": "release-notes",
-      "firstSeen": "2026-10-29"
-    },
-    {
-      "url": "https://suno.com/release-notes/mobile-app-improvements\\",
-      "title": "Mobile app improvements\\",
-      "source": "release-notes",
-      "firstSeen": "2026-10-29"
-    },
-    {
-      "url": "https://suno.com/release-notes/android-auto-and-carplay-integration\\",
-      "title": "Android auto and carplay integration\\",
-      "source": "release-notes",
-      "firstSeen": "2026-10-29"
-    },
-    {
-      "url": "https://suno.com/release-notes/introducing-v5-5-voices-custom-models-and-my-taste\\",
-      "title": "Introducing v5 5 voices custom models and my taste\\",
-      "source": "release-notes",
-      "firstSeen": "2026-10-29"
-    },
-    {
-      "url": "https://suno.com/release-notes/studio-just-leveled-up\\",
-      "title": "Studio just leveled up\\",
       "source": "release-notes",
       "firstSeen": "2026-10-29"
     }
